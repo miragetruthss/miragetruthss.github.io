@@ -1,1 +1,4 @@
-[]
+[
+  { "title": "Book One", "author": "Author Name", "cover": "", "story": "My story with this book." },
+  { "title": "Book Two", "author": "Author Name", "cover": "", "story": "Another story." }
+]

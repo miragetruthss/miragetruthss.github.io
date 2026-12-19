@@ -1,0 +1,31 @@
+#games-list {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+}
+.game { min-width: 200px; max-width: 200px; }
+.game img, .no-cover { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: #222; }
+.no-cover { display: grid; place-items: center; text-align: center; padding: 0.5rem; }
+.hours { color: var(--accent); }
+
+#books-wrap { display: flex; gap: 2rem; }
+#books-shelf { display: flex; gap: 0.5rem; }
+.spine {
+  writing-mode: vertical-rl;
+  background: var(--bg);
+  color: var(--fg);
+  border: 2px solid var(--muted);
+  padding: 1rem 0.5rem;
+  font: inherit;
+  cursor: pointer;
+}
+.spine.active { border-color: var(--accent); color: var(--accent); }
+#book-detail img { max-width: 160px; }
+
+#music-list {
+  max-height: 50vh;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+}
+.artist { color: var(--muted); margin-left: 0.5rem; }

@@ -7,15 +7,38 @@
     <title>mirage</title>
   </head>
   <body>
-    <button id="theme-toggle" type="button">P5 / P3</button>
+    <button id="theme-toggle" type="button" data-magnetic>P5 / P3</button>
+    <nav id="nav">
+      <ul id="nav-menu"></ul>
+      <button id="nav-toggle" type="button" aria-expanded="false" aria-label="Menu" data-magnetic>
+        <span id="nav-icon"></span>
+    </button>
+    </nav>
 
     <main id="viewport">
       <div id="track">
         <section class="panel" id="home"><h1>Home</h1></section>
         <section class="panel" id="about"><h2>About</h2></section>
-        <section class="panel" id="games"><h2>Games</h2></section>
-        <section class="panel" id="books"><h2>Books</h2></section>
-        <section class="panel" id="music"><h2>Music</h2></section>
+        <section class="panel" id="games">
+          <h2>Games</h2>
+          <div id="games-list"></div>
+        </section>
+
+        <section class="panel" id="books">
+          <h2>Books</h2>
+          <div id="books-wrap">
+            <div id="books-shelf"></div>
+            <div id="book-detail"></div>
+          </div>
+          <button id="book-prev" type="button">&lt;</button>
+          <button id="book-next" type="button">&gt;</button>
+        </section>
+
+        <section class="panel" id="music">
+          <h2>Music</h2>
+          <div id="music-stats"></div>
+          <ul id="music-list"></ul>
+        </section>
         <section class="panel" id="otaku"><h2>Otaku</h2></section>
         <section class="panel" id="setup"><h2>Setup</h2></section>
         <section class="panel" id="projects"><h2>Projects</h2></section>

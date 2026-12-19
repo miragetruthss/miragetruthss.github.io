@@ -3,6 +3,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+let st = null; // the desktop ScrollTrigger (null on mobile)
+
 export function initScroll() {
   const mm = gsap.matchMedia();
 
@@ -10,10 +12,10 @@ export function initScroll() {
     const track = document.querySelector("#track");
     const panels = document.querySelectorAll(".panel");
     const step = 1 / (panels.length - 1);
-    const THRESHOLD = 0.2; // how far into the next panel before it snaps forward (0 to 1)
+    const THRESHOLD = 0.2;
     const distance = () => track.scrollWidth - window.innerWidth;
 
-    gsap.to(track, {
+    const tween = gsap.to(track, {
       x: () => -distance(),
       ease: "none",
       scrollTrigger: {
@@ -38,5 +40,31 @@ export function initScroll() {
         },
       },
     });
+
+    st = tween.scrollTrigger;
+    return () => { st = null; };
   });
+}
+
+export function goToPanel(index) {
+  const panels = document.querySelectorAll(".panel");
+  if (st) {
+    const y = st.start + (st.end - st.start) * (index / (panels.length - 1));
+    window.scrollTo({ top: y, behavior: "smooth" });
+  } else {
+    panels[index].scrollIntoView({ behavior: "smooth" });
+  }
+}
+
+export function getActiveIndex() {
+  const panels = document.querySelectorAll(".panel");
+  if (st) return Math.round(st.progress * (panels.length - 1));
+
+  let best = 0;
+  let bestDist = Infinity;
+  panels.forEach((p, i) => {
+    const d = Math.abs(p.getBoundingClientRect().top);
+    if (d < bestDist) { bestDist = d; best = i; }
+  });
+  return best;
 }

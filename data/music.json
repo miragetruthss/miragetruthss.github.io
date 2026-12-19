@@ -1,1 +1,5 @@
-[]
+[[
+  { "title": "Song One", "artist": "Artist A", "language": "Japanese", "genre": "Rock" },
+  { "title": "Song Two", "artist": "Artist B", "language": "Japanese", "genre": "Jazz" },
+  { "title": "Song Three", "artist": "Artist A", "language": "English", "genre": "Rock" }
+]]

@@ -1,14 +1,20 @@
 :root,
 [data-theme="p5"] {
-  --bg: #0a0a0a;
-  --fg: #f5f5f5;
-  --accent: #e60012;
-  --muted: #8a8a8a;
+  --bg: #0d0d10;          /* near-black, a hair of blue so it isn't harsh */
+  --surface: #17171c;     /* cards, menus, panels */
+  --fg: #edf2f4;          /* platinum: soft white, easier than pure #fff */
+  --muted: #8d99ae;       /* lavender grey */
+  --accent: #ef233c;      /* punch red: main highlight */
+  --accent-deep: #990100; /* oxblood: shadows, big color blocks */
+  --accent-soft: #f4acb7; /* cherry blossom: the "white in the red" */
 }
 
 [data-theme="p3"] {
-  --bg: #050b1f;
-  --fg: #dff4ff;
-  --accent: #2f8cff;
-  --muted: #5a7699;
+  --bg: #080c1c;
+  --surface: #111733;
+  --fg: #edf2f4;
+  --muted: #8d99ae;
+  --accent: #4da3ff;
+  --accent-deep: #1b4d99;
+  --accent-soft: #bfe0ff;
 }
