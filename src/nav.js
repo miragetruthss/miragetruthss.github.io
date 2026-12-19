@@ -14,14 +14,7 @@ const SECTIONS = [
   { label: "Socials", icon: "🔗" },
 ];
 
-// Replace the "#" ones with your real links
-const SOCIALS = [
-  { label: "GitHub", href: "https://github.com/miragetruthss" },
-  { label: "Discord", href: "#" },
-  { label: "Instagram", href: "#" },
-  { label: "Steam", href: "#" },
-  { label: "Email", href: "mailto:you@example.com" },
-];
+import SOCIALS from "../data/socials.json";
 
 export function initNav() {
   const nav = document.querySelector("#nav");

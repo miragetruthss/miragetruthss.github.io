@@ -1,13 +1,11 @@
-#games-list {
-  display: flex;
-  gap: 1rem;
-  overflow-x: auto;
-}
+/* ---------- games ---------- */
+#games-list { display: flex; gap: 1rem; overflow-x: auto; }
 .game { min-width: 200px; max-width: 200px; }
 .game img, .no-cover { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: #222; }
 .no-cover { display: grid; place-items: center; text-align: center; padding: 0.5rem; }
 .hours { color: var(--accent); }
 
+/* ---------- books ---------- */
 #books-wrap { display: flex; gap: 2rem; }
 #books-shelf { display: flex; gap: 0.5rem; }
 .spine {
@@ -22,10 +20,18 @@
 .spine.active { border-color: var(--accent); color: var(--accent); }
 #book-detail img { max-width: 160px; }
 
-#music-list {
-  max-height: 50vh;
-  overflow-y: auto;
-  list-style: none;
-  padding: 0;
-}
+/* ---------- music ---------- */
+#music-list { max-height: 50vh; overflow-y: auto; list-style: none; padding: 0; }
 .artist { color: var(--muted); margin-left: 0.5rem; }
+
+/* ---------- about, otaku, setup, projects, socials ---------- */
+#about-facts, #setup-specs dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+
+#otaku-favs, #setup-specs, #setup-shots, #projects-list { display: flex; flex-wrap: wrap; gap: 2rem; }
+#setup-shots img { max-width: 280px; }
+.project { max-width: 320px; }
+
+#setup-links a, #socials-list a { color: var(--accent); }
+#socials-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1.5rem; }

@@ -1,1 +1,8 @@
-[]
+{
+  "stats": { "watched": 0, "read": 0 },
+  "favorites": [
+    { "category": "Romance", "title": "Title", "type": "anime", "note": "Optional one-liner." },
+    { "category": "Action", "title": "Title", "type": "manga", "note": "" },
+    { "category": "Comedy", "title": "Title", "type": "anime", "note": "" }
+  ]
+}

@@ -145,3 +145,44 @@ body.has-cursor * { cursor: none !important; }
   animation: blink 1s steps(1) infinite;
 }
 @keyframes blink { 50% { opacity: 0; } }
+
+/* ---------- last played widget ---------- */
+#last-played {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  padding: 0.6rem 0.9rem;
+}
+#last-played[hidden] { display: none; }
+#lp-tab { display: none; }
+#lp-body { display: flex; flex-direction: column; font-size: 0.85rem; }
+.lp-label, .lp-when { color: var(--muted); font-size: 0.75rem; }
+
+/* phones: tucked into the left edge, tap the arrow to slide it out */
+@media (max-width: 767px) {
+  #last-played {
+    left: 0;
+    bottom: 5.5rem;
+    border-left: 0;
+    transform: translateX(calc(-100% + 2rem));
+    transition: transform 0.25s;
+  }
+  #last-played.open { transform: none; }
+  #lp-tab {
+    display: block;
+    order: 2;
+    margin-left: 0.6rem;
+    background: none;
+    border: 0;
+    color: var(--accent);
+    font-size: 1.4rem;
+    width: 1.4rem;
+    cursor: pointer;
+  }
+  #last-played.open #lp-tab { transform: rotate(180deg); }
+}

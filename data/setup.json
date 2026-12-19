@@ -1,0 +1,18 @@
+{
+  "hardware": [
+    { "label": "CPU", "value": "..." },
+    { "label": "GPU", "value": "..." },
+    { "label": "RAM", "value": "..." }
+  ],
+  "software": [
+    { "label": "OS", "value": "..." },
+    { "label": "WM", "value": "..." },
+    { "label": "Terminal", "value": "..." }
+  ],
+  "screenshots": [
+    { "src": "/images/setup/desktop.png", "caption": "My desktop" }
+  ],
+  "links": [
+    { "label": "Dotfiles", "href": "https://github.com/miragetruthss" }
+  ]
+}

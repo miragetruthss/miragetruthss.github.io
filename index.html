@@ -8,6 +8,12 @@
   </head>
   <body>
     <button id="theme-toggle" type="button" data-magnetic>P5 / P3</button>
+    
+    <aside id="last-played">
+      <button id="lp-tab" type="button" aria-label="Last played game">‹</button>
+      <div id="lp-body"></div>
+    </aside>
+
     <nav id="nav">
       <ul id="nav-menu"></ul>
       <button id="nav-toggle" type="button" aria-expanded="false" aria-label="Menu" data-magnetic>
@@ -17,8 +23,19 @@
 
     <main id="viewport">
       <div id="track">
-        <section class="panel" id="home"><h1>Home</h1></section>
-        <section class="panel" id="about"><h2>About</h2></section>
+
+        <section class="panel" id="home">
+          <h1 id="hero-name"></h1>
+          <p id="hero-alias"></p>
+          <p id="hero-tagline"></p>
+        </section>
+
+        <section class="panel" id="about">
+          <h2>About</h2>
+          <p id="about-intro"></p>
+          <dl id="about-facts"></dl>
+        </section>
+
         <section class="panel" id="games">
           <h2>Games</h2>
           <div id="games-list"></div>
@@ -39,10 +56,30 @@
           <div id="music-stats"></div>
           <ul id="music-list"></ul>
         </section>
-        <section class="panel" id="otaku"><h2>Otaku</h2></section>
-        <section class="panel" id="setup"><h2>Setup</h2></section>
-        <section class="panel" id="projects"><h2>Projects</h2></section>
-        <section class="panel" id="contact"><h2>Socials</h2></section>
+
+        <section class="panel" id="otaku">
+          <h2>Otaku</h2>
+          <div id="otaku-stats"></div>
+          <div id="otaku-favs"></div>
+        </section>
+
+        <section class="panel" id="setup">
+          <h2>Setup</h2>
+          <div id="setup-specs"></div>
+          <div id="setup-shots"></div>
+          <div id="setup-links"></div>
+        </section>
+
+        <section class="panel" id="projects">
+          <h2>Projects</h2>
+          <div id="projects-list"></div>
+        </section>
+
+        <section class="panel" id="contact">
+          <h2>Socials</h2>
+          <ul id="socials-list"></ul>
+        </section>
+      
       </div>
     </main>
 
