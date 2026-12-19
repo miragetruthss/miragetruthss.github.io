@@ -11,7 +11,7 @@ const PAUSE_COUNT = 6;  // how many times the log stalls on a "slow process"
 const PAUSE_CHOICES = [50, 80, 120, 180, 260]; // stall lengths in ms
 const SLOW = ["Network Manager Wait Online", "Steam Sync Timer", "Display Manager", "Package Cache Update", "Bluetooth Service"];
 const MAX_LINES = 90;   // keeps the page light while lines fly by
-const GRUB_ENTRIES = ["mirage-os", "Advanced options for mirage-os", "UEFI Firmware Settings"];
+const GRUB_ENTRIES = ["mirage", "Advanced options for mirage", "UEFI Firmware Settings"];
 
 const FUNCS = [
   "initTheme()", "renderAll()", "renderGames()", "renderBooks()", "renderMusic()",

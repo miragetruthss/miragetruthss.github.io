@@ -1,10 +1,10 @@
 {
-  "name": "Your Real Name",
+  "name": "Ishan Chaudhuri",
   "alias": "mirage",
-  "tagline": "A short line about you.",
-  "intro": "Two or three sentences in your own voice.",
+  "tagline": "idk what to put here",
+  "intro": "hi?",
   "facts": [
-    { "label": "Region", "value": "Country" },
+    { "label": "Region", "value": "India" },
     { "label": "Into", "value": "games, books, music, anime" },
     { "label": "Currently", "value": "building this site" },
     { "label": "Fun fact", "value": "Something small and true." }

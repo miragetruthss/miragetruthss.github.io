@@ -1,0 +1,64 @@
+.cutout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15em 0.05em;
+  margin: 0;
+  line-height: 1;
+  font-size: clamp(2.2rem, 6vw, 5rem);
+}
+#hero-name.cutout { font-size: clamp(3rem, 11vw, 9rem); }
+.cut-space { width: 0.4em; }
+
+.cut {
+  display: inline-block;
+  padding: 0.08em 0.16em;
+  line-height: 1;
+  transform: translateY(var(--y)) rotate(var(--r)) scale(var(--k));
+  box-shadow: 0.06em 0.06em 0 var(--accent-deep);
+  transition: transform 0.15s;
+  user-select: none;
+}
+.cut:hover {
+  transform: translateY(var(--y)) rotate(calc(var(--r) * -1.5)) scale(1.12);
+}
+
+/* five mismatched fonts */
+.f0 { font-family: "Anton", sans-serif; }
+.f1 { font-family: "Abril Fatface", serif; }
+.f2 { font-family: "Alfa Slab One", serif; }
+.f3 { font-family: "Bebas Neue", sans-serif; }
+.f4 { font-family: "Playfair Display", serif; font-weight: 900; }
+
+/* four paper colors, all from the theme so the P5/P3 toggle recolors them */
+.s0 { background: var(--fg); color: var(--bg); }
+.s1 { background: var(--accent); color: var(--fg); }
+.s2 { background: var(--surface); color: var(--fg); outline: 0.04em solid var(--fg); outline-offset: -0.04em; }
+.s3 { background: var(--accent-soft); color: var(--bg); }
+
+/* hero letters pop in after the boot finishes */
+@keyframes cut-pop {
+  from {
+    opacity: 0;
+    transform: translateY(0.5em) rotate(calc(var(--r) + 25deg)) scale(0.2);
+  }
+}
+.cutout.pop .cut {
+  animation: cut-pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1) backwards;
+  animation-delay: calc(var(--i) * 50ms);
+}
+
+/* the alias under the name */
+#hero-alias {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.4rem;
+  letter-spacing: 0.25em;
+  color: var(--accent-soft);
+}
+#hero-alias::before { content: "aka "; color: var(--muted); letter-spacing: normal; }
+#hero-tagline { color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cut { transition: none; }
+  .cutout.pop .cut { animation: none; }
+}
