@@ -1,13 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="p5">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mirage-site</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>mirage</title>
   </head>
   <body>
-    <div id="app"></div>
+    <button id="theme-toggle" type="button">P5 / P3</button>
+
+    <main id="viewport">
+      <div id="track">
+        <section class="panel" id="home"><h1>Home</h1></section>
+        <section class="panel" id="about"><h2>About</h2></section>
+        <section class="panel" id="games"><h2>Games</h2></section>
+        <section class="panel" id="books"><h2>Books</h2></section>
+        <section class="panel" id="music"><h2>Music</h2></section>
+        <section class="panel" id="otaku"><h2>Otaku</h2></section>
+        <section class="panel" id="setup"><h2>Setup</h2></section>
+        <section class="panel" id="projects"><h2>Projects</h2></section>
+        <section class="panel" id="contact"><h2>Socials</h2></section>
+      </div>
+    </main>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
