@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d0d10"/>
+  <rect x="80" y="80" width="1040" height="470" fill="none" stroke="#ef233c" stroke-width="4"/>
+  <rect x="140" y="150" width="90" height="90" fill="#ef233c" transform="rotate(45 185 195)"/>
+  <text x="140" y="400" font-family="monospace" font-size="150" font-weight="bold" fill="#edf2f4">mirage</text>
+  <text x="144" y="470" font-family="monospace" font-size="38" fill="#f4acb7">games · books · music · setup</text>
+  <text x="144" y="520" font-family="monospace" font-size="28" fill="#8d99ae">miragetruthss.github.io</text>
+</svg>
