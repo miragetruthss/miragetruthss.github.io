@@ -1,1 +1,17 @@
-{ "games": {}, "lastPlayed": null }
+{
+  "games": {
+    "1030300": {
+      "name": "Hollow Knight: Silksong",
+      "hours": 4.6
+    },
+    "1687950": {
+      "name": "Persona 5 Royal",
+      "hours": 122.3
+    }
+  },
+  "lastPlayed": {
+    "appid": 413150,
+    "name": "Stardew Valley",
+    "at": 1797657142
+  }
+}
