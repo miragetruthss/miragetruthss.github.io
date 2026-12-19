@@ -7,10 +7,12 @@ import { renderAll } from "./render.js";
 import { initScroll } from "./scroll.js";
 import { initNav } from "./nav.js";
 import { initCursor, initMagnetic } from "./cursor.js";
+import { runBoot } from "./boot.js";
 
 initTheme();
 renderAll();
 initScroll();
-initNav();       // build the menu first...
+initNav();
 initCursor();
-initMagnetic();  // ...so the magnetic effect also reaches its buttons
+initMagnetic();
+runBoot(); // plays over the finished site

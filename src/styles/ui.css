@@ -85,3 +85,63 @@ body.has-cursor * { cursor: none !important; }
 }
 #cursor { width: 12px; height: 12px; background: var(--accent); }
 #cursor-trail { width: 8px; height: 8px; border-radius: 50%; background: var(--fg); }
+
+/* ---------- boot screen ---------- */
+#boot {
+  position: fixed;
+  inset: 0;
+  z-index: 9000; /* above the site, below the custom cursor (9999) */
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-monospace, "JetBrains Mono", monospace;
+  font-size: clamp(11px, 1.4vw, 15px);
+  line-height: 1.4;
+  padding: 1.25rem;
+  overflow: hidden;
+}
+#boot-screen {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* new lines push old ones up, like a real terminal */
+  white-space: pre-wrap;
+}
+#boot-screen.tty { justify-content: flex-start; }
+#boot-screen.grub { justify-content: center; align-items: center; gap: 1.5rem; }
+
+#boot-skip {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  background: none;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+  font: inherit;
+  padding: 0.35rem 0.8rem;
+  cursor: pointer;
+}
+#boot-skip:hover { color: var(--accent); border-color: var(--accent); }
+
+.ok { color: var(--green); }
+.warn { color: var(--muted); }
+.ps1 { color: var(--green); }
+
+.grub-box {
+  border: 1px solid var(--green);
+  width: min(560px, 90vw);
+  padding: 0.5rem 0;
+}
+.grub-box li.sel { background: var(--green); color: var(--bg); }
+
+.grub-title { text-align: center; padding-bottom: 0.5rem; }
+.grub-box ul { list-style: none; margin: 0; padding: 0; }
+.grub-box li { padding: 0.15rem 1rem; }
+.grub-help { width: min(560px, 90vw); color: var(--muted); }
+
+.caret::after {
+  content: "█";
+  margin-left: 2px;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }

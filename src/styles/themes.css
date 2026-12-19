@@ -7,6 +7,7 @@
   --accent: #ef233c;      /* punch red: main highlight */
   --accent-deep: #990100; /* oxblood: shadows, big color blocks */
   --accent-soft: #f4acb7; /* cherry blossom: the "white in the red" */
+  --green: #5ad18a;
 }
 
 [data-theme="p3"] {
@@ -17,4 +18,5 @@
   --accent: #4da3ff;
   --accent-deep: #1b4d99;
   --accent-soft: #bfe0ff;
+  --green: #5ad18a;
 }
