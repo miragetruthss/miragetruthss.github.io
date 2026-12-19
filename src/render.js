@@ -1,3 +1,6 @@
+import games from "../data/games.json";
+import books from "../data/books.json";
+import music from "../data/music.json";
 import profile from "../data/profile.json";
 import otaku from "../data/otaku.json";
 import setup from "../data/setup.json";
