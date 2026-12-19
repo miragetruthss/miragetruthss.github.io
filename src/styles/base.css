@@ -27,3 +27,15 @@ h1, h2 { color: var(--accent); }
   font: inherit;
   cursor: pointer;
 }
+
+@media (min-width: 768px) {
+  #viewport { overflow: hidden; }
+  #track { display: flex; width: max-content; }
+  .panel {
+    width: 100vw;
+    height: 100vh;
+    min-height: 0;
+    border-bottom: 0;
+    border-right: 2px solid var(--accent);
+  }
+}
